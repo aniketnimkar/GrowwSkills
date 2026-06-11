@@ -1,0 +1,14 @@
+<<<<<<< HEAD
+I am the MASTERRRRR!!!!
+=======
+Whatss uppp gang???
+
+
+WE DID ALLL The PAYMENTTTT!!!!
+<<<<<<< HEAD
+>>>>>>> payment
+=======
+
+
+Google Payyyy!!
+>>>>>>> f10ad41 (google pay)
